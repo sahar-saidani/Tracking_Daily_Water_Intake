@@ -1,0 +1,30 @@
+
+# LLM & AI requirements
+langchain==0.1.12 # framework qui facile l'integration des models 
+openai==1.14.1 # SDK pour utiliser l'API OpenAI
+llama-index # framework pour construire les RAG(retrievals) permet de connecter des bases de donnees , pdf , documents a un llm
+
+#backend requirements
+fastapi==0.109.2
+uvicorn==0.27.0.post1
+
+#database requirements
+sqlalchemy==2.0.27
+sqlite-utils==3.35
+
+
+#environment variables
+python-dotenv==1.0.1
+
+
+#logging & debugging
+loguru==0.7.2
+
+#task scheduling
+APScheduler==3.10.4
+
+#CLI interaction
+typer==0.9.0
+
+#streamlit for frontend
+streamlit==1.31.1
